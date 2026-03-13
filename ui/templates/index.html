@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Permit Automation Console</title>
+    <style>
+      :root {
+        --bg: #f3efe4;
+        --panel: #fffaf0;
+        --ink: #1d3124;
+        --muted: #5e6d61;
+        --accent: #146c43;
+        --accent-soft: #d8f2dc;
+        --border: #d6d0bf;
+        --danger: #7d2e2e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background:
+          radial-gradient(circle at top left, rgba(20, 108, 67, 0.14), transparent 30%),
+          linear-gradient(180deg, #f7f2e8 0%, var(--bg) 100%);
+        color: var(--ink);
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(320px, 460px) minmax(320px, 1fr);
+        gap: 24px;
+        padding: 32px;
+        min-height: 100vh;
+      }
+
+      .panel {
+        background: rgba(255, 250, 240, 0.92);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 18px 60px rgba(31, 42, 35, 0.1);
+        backdrop-filter: blur(8px);
+      }
+
+      h1, h2 {
+        margin-top: 0;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+        margin-bottom: 12px;
+      }
+
+      p {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      form {
+        display: grid;
+        gap: 14px;
+      }
+
+      label {
+        display: grid;
+        gap: 6px;
+        font-size: 0.95rem;
+      }
+
+      input {
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 12px 14px;
+        font: inherit;
+        background: #fffdf7;
+      }
+
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 14px 18px;
+        font: inherit;
+        background: linear-gradient(135deg, #114b2e, var(--accent));
+        color: white;
+        cursor: pointer;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 0.82rem;
+        margin-bottom: 10px;
+      }
+
+      .result-grid {
+        display: grid;
+        gap: 16px;
+      }
+
+      .stat {
+        padding: 16px;
+        border-radius: 16px;
+        background: #f8f4ea;
+        border: 1px solid var(--border);
+      }
+
+      pre {
+        margin: 0;
+        padding: 18px;
+        border-radius: 16px;
+        overflow: auto;
+        background: #1e2b22;
+        color: #eef7f0;
+        font-size: 0.9rem;
+      }
+
+      .empty {
+        border: 1px dashed var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        background: rgba(255, 255, 255, 0.45);
+      }
+
+      .success {
+        color: var(--accent);
+      }
+
+      .failure {
+        color: var(--danger);
+      }
+
+      @media (max-width: 900px) {
+        .layout {
+          grid-template-columns: 1fr;
+          padding: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <div class="badge">AI Permit Automation</div>
+        <h1>Permit Filing Test Console</h1>
+        <p>Submit a permit request and inspect the simulated multi-agent workflow, browser automation result, and filing receipt.</p>
+        <form method="post">
+          <label>
+            Project Address
+            <input name="project_address" value="{{ form_data.project_address }}" required>
+          </label>
+          <label>
+            Project Type
+            <input name="project_type" value="{{ form_data.project_type }}" required>
+          </label>
+          <label>
+            Contractor Name
+            <input name="contractor_name" value="{{ form_data.contractor_name }}" required>
+          </label>
+          <label>
+            License Number
+            <input name="license_number" value="{{ form_data.license_number }}" required>
+          </label>
+          <label>
+            Installation Size (kW)
+            <input name="installation_size_kw" value="{{ form_data.installation_size_kw }}">
+          </label>
+          <label>
+            Property Owner
+            <input name="property_owner" value="{{ form_data.property_owner }}" required>
+          </label>
+          <label>
+            Valuation
+            <input name="valuation" value="{{ form_data.valuation }}">
+          </label>
+          <label>
+            Email
+            <input name="email" value="{{ form_data.email }}">
+          </label>
+          <label>
+            Phone
+            <input name="phone" value="{{ form_data.phone }}">
+          </label>
+          <button type="submit">Run Permit Workflow</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Workflow Output</h2>
+        {% if result %}
+        <div class="result-grid">
+          <div class="stat">
+            <strong>Status:</strong>
+            <span class="{{ 'success' if result.status == 'SUCCESS' else 'failure' }}">{{ result.status }}</span>
+          </div>
+          <div class="stat"><strong>Jurisdiction:</strong> {{ result.jurisdiction.jurisdiction }}</div>
+          <div class="stat"><strong>Permit Type:</strong> {{ result.permit_decision.permit_type }}</div>
+          <div class="stat"><strong>Permit ID:</strong> {{ result.submission_result.permit_id }}</div>
+          <div class="stat"><strong>Portal:</strong> {{ result.submission_result.portal_url }}</div>
+          <pre>{{ pretty_json }}</pre>
+        </div>
+        {% else %}
+        <div class="empty">
+          Run the form to generate a permit submission receipt, AI decision trace, and browser automation payload.
+        </div>
+        {% endif %}
+      </section>
+    </main>
+  </body>
+</html>

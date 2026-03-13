@@ -1,0 +1,90 @@
+{
+  "jurisdictions": [
+    {
+      "jurisdiction": "Salt Lake City",
+      "match_tokens": ["salt lake city", "slc"],
+      "permit_portal": "https://permits.slc.gov",
+      "browser": "chromium",
+      "solar_permit_type": "Solar Electrical Permit",
+      "default_permit_type": "General Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "email"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "email"
+      ],
+      "portal_fields": [
+        {"name": "contractor_name", "selector": "#contractorInput"},
+        {"name": "license_number", "selector": "#licenseField"},
+        {"name": "installation_size_kw", "selector": "#systemSize"},
+        {"name": "property_owner", "selector": "#ownerName"},
+        {"name": "valuation", "selector": "#valuation"},
+        {"name": "email", "selector": "#email"}
+      ]
+    },
+    {
+      "jurisdiction": "Provo",
+      "match_tokens": ["provo"],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {"name": "contractor_name", "selector": "#contractorName"},
+        {"name": "license_number", "selector": "#licenseNumber"},
+        {"name": "installation_size_kw", "selector": "#installationSize"},
+        {"name": "property_owner", "selector": "#owner"},
+        {"name": "valuation", "selector": "#projectValuation"},
+        {"name": "phone", "selector": "#phone"}
+      ]
+    }
+  ],
+  "default": {
+    "jurisdiction": "Default City",
+    "permit_portal": "https://permits.example.gov",
+    "browser": "webkit",
+    "default_permit_type": "General Building Permit",
+    "solar_permit_type": "Solar Permit",
+    "default_required_fields": [
+      "contractor_name",
+      "license_number",
+      "property_owner"
+    ],
+    "solar_required_fields": [
+      "contractor_name",
+      "license_number",
+      "installation_size_kw",
+      "property_owner"
+    ],
+    "portal_fields": [
+      {"name": "contractor_name", "selector": "#contractor"},
+      {"name": "license_number", "selector": "#license"},
+      {"name": "installation_size_kw", "selector": "#size"},
+      {"name": "property_owner", "selector": "#owner"}
+    ]
+  }
+}

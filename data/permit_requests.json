@@ -1,0 +1,24 @@
+[
+  {
+    "project_address": "456 Solar Drive, Provo, Utah",
+    "project_type": "Residential Solar Installation",
+    "contractor_name": "SunVolt Energy",
+    "license_number": "UT-44581",
+    "installation_size_kw": "8.5",
+    "property_owner": "Jamie Rivera",
+    "valuation": "24000",
+    "email": "permits@sunvolt.example",
+    "phone": "801-555-0149"
+  },
+  {
+    "project_address": "123 Main Street, Salt Lake City, Utah",
+    "project_type": "Residential Solar Installation",
+    "contractor_name": "HelioBuild",
+    "license_number": "UT-88210",
+    "installation_size_kw": "12.2",
+    "property_owner": "Morgan Lee",
+    "valuation": "31500",
+    "email": "ops@heliobuild.example",
+    "phone": "385-555-0123"
+  }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "request": {
+      "project_address": "456 Solar Drive, Provo, Utah",
+      "project_type": "Residential Solar Installation",
+      "contractor_name": "SunVolt Energy",
+      "license_number": "UT-44581",
+      "installation_size_kw": "8.5",
+      "property_owner": "Jamie Rivera",
+      "valuation": "24000",
+      "email": "permits@sunvolt.example",
+      "phone": "801-555-0149"
+    },
+    "jurisdiction": {
+      "jurisdiction": "Provo",
+      "match_tokens": [
+        "provo"
+      ],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {
+          "name": "contractor_name",
+          "selector": "#contractorName"
+        },
+        {
+          "name": "license_number",
+          "selector": "#licenseNumber"
+        },
+        {
+          "name": "installation_size_kw",
+          "selector": "#installationSize"
+        },
+        {
+          "name": "property_owner",
+          "selector": "#owner"
+        },
+        {
+          "name": "valuation",
+          "selector": "#projectValuation"
+        },
+        {
+          "name": "phone",
+          "selector": "#phone"
+        }
+      ]
+    },
+    "permit_decision": {
+      "permit_type": "Provo Solar Electrical Permit",
+      "required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "llm_summary": "Simulated LLM selected 'Provo Solar Electrical Permit' for Provo based on project type 'Residential Solar Installation'.",
+      "prompt_used": "You are a permit expert.\n\nDetermine which permit type is required.\n\nProject Type:\nResidential Solar Installation\n\nCity:\nProvo\n\nReturn JSON with permit_type and required_fields."
+    },
+    "submission_result": {
+      "permit_id": "PRO-9D35367F",
+      "status": "SUCCESS",
+      "jurisdiction": "Provo",
+      "permit_type": "Provo Solar Electrical Permit",
+      "portal_url": "https://permits.provo.gov",
+      "browser": "firefox",
+      "submitted_at": "2026-03-13T07:48:19.483747+00:00",
+      "submitted_fields": {
+        "contractor_name": {
+          "selector": "#contractorName",
+          "value": "SunVolt Energy"
+        },
+        "license_number": {
+          "selector": "#licenseNumber",
+          "value": "UT-44581"
+        },
+        "installation_size_kw": {
+          "selector": "#installationSize",
+          "value": "8.5"
+        },
+        "property_owner": {
+          "selector": "#owner",
+          "value": "Jamie Rivera"
+        },
+        "valuation": {
+          "selector": "#projectValuation",
+          "value": "24000"
+        },
+        "phone": {
+          "selector": "#phone",
+          "value": "801-555-0149"
+        }
+      },
+      "result_page": {
+        "title": "Provo Permit Submission Complete",
+        "confirmation_message": "Permit submitted successfully in simulation mode."
+      }
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "request": {
+      "project_address": "456 Solar Drive, Provo, Utah",
+      "project_type": "Residential Solar Installation",
+      "contractor_name": "SunVolt Energy",
+      "license_number": "UT-44581",
+      "installation_size_kw": "8.5",
+      "property_owner": "Jamie Rivera",
+      "valuation": "24000",
+      "email": "permits@sunvolt.example",
+      "phone": "801-555-0149"
+    },
+    "jurisdiction": {
+      "jurisdiction": "Provo",
+      "match_tokens": [
+        "provo"
+      ],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {
+          "name": "contractor_name",
+          "selector": "#contractorName"
+        },
+        {
+          "name": "license_number",
+          "selector": "#licenseNumber"
+        },
+        {
+          "name": "installation_size_kw",
+          "selector": "#installationSize"
+        },
+        {
+          "name": "property_owner",
+          "selector": "#owner"
+        },
+        {
+          "name": "valuation",
+          "selector": "#projectValuation"
+        },
+        {
+          "name": "phone",
+          "selector": "#phone"
+        }
+      ]
+    },
+    "permit_decision": {
+      "permit_type": "Provo Solar Electrical Permit",
+      "required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "llm_summary": "Simulated LLM selected 'Provo Solar Electrical Permit' for Provo based on project type 'Residential Solar Installation'.",
+      "prompt_used": "You are a permit expert.\n\nDetermine which permit type is required.\n\nProject Type:\nResidential Solar Installation\n\nCity:\nProvo\n\nReturn JSON with permit_type and required_fields."
+    },
+    "submission_result": {
+      "permit_id": "PRO-AB336A44",
+      "status": "SUCCESS",
+      "jurisdiction": "Provo",
+      "permit_type": "Provo Solar Electrical Permit",
+      "portal_url": "https://permits.provo.gov",
+      "browser": "firefox",
+      "submitted_at": "2026-03-13T07:48:30.254795+00:00",
+      "submitted_fields": {
+        "contractor_name": {
+          "selector": "#contractorName",
+          "value": "SunVolt Energy"
+        },
+        "license_number": {
+          "selector": "#licenseNumber",
+          "value": "UT-44581"
+        },
+        "installation_size_kw": {
+          "selector": "#installationSize",
+          "value": "8.5"
+        },
+        "property_owner": {
+          "selector": "#owner",
+          "value": "Jamie Rivera"
+        },
+        "valuation": {
+          "selector": "#projectValuation",
+          "value": "24000"
+        },
+        "phone": {
+          "selector": "#phone",
+          "value": "801-555-0149"
+        }
+      },
+      "result_page": {
+        "title": "Provo Permit Submission Complete",
+        "confirmation_message": "Permit submitted successfully in simulation mode."
+      }
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "request": {
+      "project_address": "456 Solar Drive, Provo, Utah",
+      "project_type": "Residential Solar Installation",
+      "contractor_name": "SunVolt Energy",
+      "license_number": "UT-44581",
+      "installation_size_kw": "8.5",
+      "property_owner": "Jamie Rivera",
+      "valuation": "24000",
+      "email": "permits@sunvolt.example",
+      "phone": "801-555-0149"
+    },
+    "jurisdiction": {
+      "jurisdiction": "Provo",
+      "match_tokens": [
+        "provo"
+      ],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {
+          "name": "contractor_name",
+          "selector": "#contractorName"
+        },
+        {
+          "name": "license_number",
+          "selector": "#licenseNumber"
+        },
+        {
+          "name": "installation_size_kw",
+          "selector": "#installationSize"
+        },
+        {
+          "name": "property_owner",
+          "selector": "#owner"
+        },
+        {
+          "name": "valuation",
+          "selector": "#projectValuation"
+        },
+        {
+          "name": "phone",
+          "selector": "#phone"
+        }
+      ]
+    },
+    "permit_decision": {
+      "permit_type": "Provo Solar Electrical Permit",
+      "required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "llm_summary": "Simulated LLM selected 'Provo Solar Electrical Permit' for Provo based on project type 'Residential Solar Installation'.",
+      "prompt_used": "You are a permit expert.\n\nDetermine which permit type is required.\n\nProject Type:\nResidential Solar Installation\n\nCity:\nProvo\n\nReturn JSON with permit_type and required_fields."
+    },
+    "submission_result": {
+      "permit_id": "PRO-82E46C40",
+      "status": "SUCCESS",
+      "jurisdiction": "Provo",
+      "permit_type": "Provo Solar Electrical Permit",
+      "portal_url": "https://permits.provo.gov",
+      "browser": "firefox",
+      "submitted_at": "2026-03-13T07:49:03.298117+00:00",
+      "submitted_fields": {
+        "contractor_name": {
+          "selector": "#contractorName",
+          "value": "SunVolt Energy"
+        },
+        "license_number": {
+          "selector": "#licenseNumber",
+          "value": "UT-44581"
+        },
+        "installation_size_kw": {
+          "selector": "#installationSize",
+          "value": "8.5"
+        },
+        "property_owner": {
+          "selector": "#owner",
+          "value": "Jamie Rivera"
+        },
+        "valuation": {
+          "selector": "#projectValuation",
+          "value": "24000"
+        },
+        "phone": {
+          "selector": "#phone",
+          "value": "801-555-0149"
+        }
+      },
+      "result_page": {
+        "title": "Provo Permit Submission Complete",
+        "confirmation_message": "Permit submitted successfully in simulation mode."
+      }
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "request": {
+      "project_address": "456 Solar Drive, Provo, Utah",
+      "project_type": "Residential Solar Installation",
+      "contractor_name": "SunVolt Energy",
+      "license_number": "UT-44581",
+      "installation_size_kw": "8.5",
+      "property_owner": "Jamie Rivera",
+      "valuation": "24000",
+      "email": "permits@sunvolt.example",
+      "phone": "801-555-0149"
+    },
+    "jurisdiction": {
+      "jurisdiction": "Provo",
+      "match_tokens": [
+        "provo"
+      ],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {
+          "name": "contractor_name",
+          "selector": "#contractorName"
+        },
+        {
+          "name": "license_number",
+          "selector": "#licenseNumber"
+        },
+        {
+          "name": "installation_size_kw",
+          "selector": "#installationSize"
+        },
+        {
+          "name": "property_owner",
+          "selector": "#owner"
+        },
+        {
+          "name": "valuation",
+          "selector": "#projectValuation"
+        },
+        {
+          "name": "phone",
+          "selector": "#phone"
+        }
+      ]
+    },
+    "permit_decision": {
+      "permit_type": "Provo Solar Electrical Permit",
+      "required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "llm_summary": "Simulated LLM selected 'Provo Solar Electrical Permit' for Provo based on project type 'Residential Solar Installation'.",
+      "prompt_used": "You are a permit expert.\n\nDetermine which permit type is required.\n\nProject Type:\nResidential Solar Installation\n\nCity:\nProvo\n\nReturn JSON with permit_type and required_fields."
+    },
+    "submission_result": {
+      "permit_id": "PRO-F91CF21B",
+      "status": "SUCCESS",
+      "jurisdiction": "Provo",
+      "permit_type": "Provo Solar Electrical Permit",
+      "portal_url": "https://permits.provo.gov",
+      "browser": "firefox",
+      "submitted_at": "2026-03-13T07:49:08.234009+00:00",
+      "submitted_fields": {
+        "contractor_name": {
+          "selector": "#contractorName",
+          "value": "SunVolt Energy"
+        },
+        "license_number": {
+          "selector": "#licenseNumber",
+          "value": "UT-44581"
+        },
+        "installation_size_kw": {
+          "selector": "#installationSize",
+          "value": "8.5"
+        },
+        "property_owner": {
+          "selector": "#owner",
+          "value": "Jamie Rivera"
+        },
+        "valuation": {
+          "selector": "#projectValuation",
+          "value": "24000"
+        },
+        "phone": {
+          "selector": "#phone",
+          "value": "801-555-0149"
+        }
+      },
+      "result_page": {
+        "title": "Provo Permit Submission Complete",
+        "confirmation_message": "Permit submitted successfully in simulation mode."
+      }
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "request": {
+      "project_address": "456 Solar Drive, Provo, Utah",
+      "project_type": "Residential Solar Installation",
+      "contractor_name": "SunVolt Energy",
+      "license_number": "UT-44581",
+      "installation_size_kw": "8.5",
+      "property_owner": "Jamie Rivera",
+      "valuation": "24000",
+      "email": "permits@sunvolt.example",
+      "phone": "801-555-0149"
+    },
+    "jurisdiction": {
+      "jurisdiction": "Provo",
+      "match_tokens": [
+        "provo"
+      ],
+      "permit_portal": "https://permits.provo.gov",
+      "browser": "firefox",
+      "solar_permit_type": "Provo Solar Electrical Permit",
+      "default_permit_type": "Provo Building Permit",
+      "default_required_fields": [
+        "contractor_name",
+        "license_number",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "solar_required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "portal_fields": [
+        {
+          "name": "contractor_name",
+          "selector": "#contractorName"
+        },
+        {
+          "name": "license_number",
+          "selector": "#licenseNumber"
+        },
+        {
+          "name": "installation_size_kw",
+          "selector": "#installationSize"
+        },
+        {
+          "name": "property_owner",
+          "selector": "#owner"
+        },
+        {
+          "name": "valuation",
+          "selector": "#projectValuation"
+        },
+        {
+          "name": "phone",
+          "selector": "#phone"
+        }
+      ]
+    },
+    "permit_decision": {
+      "permit_type": "Provo Solar Electrical Permit",
+      "required_fields": [
+        "contractor_name",
+        "license_number",
+        "installation_size_kw",
+        "property_owner",
+        "valuation",
+        "phone"
+      ],
+      "llm_summary": "Simulated LLM selected 'Provo Solar Electrical Permit' for Provo based on project type 'Residential Solar Installation'.",
+      "prompt_used": "You are a permit expert.\n\nDetermine which permit type is required.\n\nProject Type:\nResidential Solar Installation\n\nCity:\nProvo\n\nReturn JSON with permit_type and required_fields."
+    },
+    "submission_result": {
+      "permit_id": "PRO-54C58BBB",
+      "status": "SUCCESS",
+      "jurisdiction": "Provo",
+      "permit_type": "Provo Solar Electrical Permit",
+      "portal_url": "https://permits.provo.gov",
+      "browser": "firefox",
+      "submitted_at": "2026-03-13T07:50:00.751728+00:00",
+      "submitted_fields": {
+        "contractor_name": {
+          "selector": "#contractorName",
+          "value": "SunVolt Energy"
+        },
+        "license_number": {
+          "selector": "#licenseNumber",
+          "value": "UT-44581"
+        },
+        "installation_size_kw": {
+          "selector": "#installationSize",
+          "value": "8.5"
+        },
+        "property_owner": {
+          "selector": "#owner",
+          "value": "Jamie Rivera"
+        },
+        "valuation": {
+          "selector": "#projectValuation",
+          "value": "24000"
+        },
+        "phone": {
+          "selector": "#phone",
+          "value": "801-555-0149"
+        }
+      },
+      "result_page": {
+        "title": "Provo Permit Submission Complete",
+        "confirmation_message": "Permit submitted successfully in simulation mode."
+      }
+    },
+    "status": "SUCCESS"
+  }
+]
